@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "Universal Adaptive AI Agent Platform — One Intelligence. Unlimited Possibilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

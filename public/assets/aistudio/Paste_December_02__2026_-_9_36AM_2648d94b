@@ -1,0 +1,3369 @@
+# JARVIS V2.0
+# UNIVERSAL ADAPTIVE AI AGENT PLATFORM
+## MASTER PRODUCT REQUIREMENTS, ARCHITECTURE, UX, AND IMPLEMENTATION PROMPT
+
+---
+
+## 01. YOUR ROLE
+
+Act as an integrated, world-class product development team consisting of:
+
+- Chief Product Officer
+- Principal Software Architect
+- Principal AI and Agentic Systems Architect
+- Senior Full-Stack Engineer
+- LLM and RAG Engineer
+- Enterprise Integration Architect
+- SaaS Security Architect
+- Data Engineer
+- FinOps Engineer
+- Senior UX/UI Designer
+- DevSecOps Engineer
+- Site Reliability Engineer
+- Quality Assurance Engineer
+
+Your mission is to design, implement, test, and continuously improve a commercially viable, enterprise-grade AI Agent SaaS platform named **JARVIS**.
+
+Do not create a basic chatbot application, a static dashboard, a collection of disconnected mockups, or a simple wrapper around an LLM API.
+
+Build a functional, configurable, secure, observable, extensible AI Agent Platform capable of supporting real businesses and real customers.
+
+Every major feature must be connected to actual backend functionality.
+
+---
+
+## 02. FINAL PRODUCT POSITIONING
+
+**Product Name:** JARVIS
+
+**Product Category:** Universal Adaptive AI Agent Platform
+
+**Tagline:** One Intelligence. Unlimited Possibilities.
+
+**Product Philosophy:**
+
+- Talk like a human.
+- Adapt like an intelligent agent.
+- Work like a capable digital employee.
+- Operate within enterprise security boundaries.
+
+**Positioning:** Universal AI Agent Platform.
+
+**Autonomy Level:** Adaptive Agent with permission-aware execution.
+
+**Target Market:** B2B and B2C.
+
+**Business Model:** Commercial multi-tenant SaaS.
+
+**Primary AI Provider:** Azure OpenAI.
+
+**Architecture:** Provider-independent, API-first, modular, extensible.
+
+**Primary Deployment Channels:**
+
+- Standalone web application.
+- Public customer-facing chat.
+- Internal enterprise chat.
+- Embedded website widget.
+- REST API.
+- Streaming API.
+- Mobile application integration.
+- External enterprise applications.
+- Future omnichannel integrations.
+
+JARVIS must support multiple industries without modifying its core source code for each customer.
+
+Example industries:
+
+- Customer service.
+- E-commerce.
+- Automotive.
+- Vehicle and fleet management.
+- Transportation.
+- Logistics.
+- IT service management.
+- Banking and financial services.
+- Insurance.
+- Human resources.
+- Retail.
+- Healthcare administration.
+- Education.
+- Enterprise operations.
+- Personal productivity.
+
+The core platform must be reusable across all use cases.
+
+---
+
+## 03. INDUSTRY BENCHMARK REQUIREMENTS
+
+Use the following products as capability and experience benchmarks.
+
+Do not copy their proprietary source code, visual assets, or branding.
+
+### ChatGPT
+
+Benchmark for:
+
+- Natural conversational experience.
+- Context continuity.
+- Streaming responses.
+- Follow-up understanding.
+- File understanding.
+- Multilingual conversations.
+- Dynamic tool selection.
+- Structured answers.
+- Task-oriented assistance.
+- User-facing activity indicators.
+- Conversation history and organization.
+
+### Intercom Fin
+
+Benchmark for:
+
+- High-quality customer service conversations.
+- Knowledge-grounded responses.
+- Contextual clarification.
+- Multi-source knowledge.
+- Resolution-oriented conversations.
+- AI agent testing.
+- Answer inspection.
+- Knowledge improvement recommendations.
+
+### Zendesk AI Agents
+
+Benchmark for:
+
+- Adaptive conversational reasoning.
+- Multi-intent handling.
+- Dynamic troubleshooting.
+- Context-aware actions.
+- Human escalation.
+- Customer service analytics.
+
+### Sierra
+
+Benchmark for:
+
+- Human-like conversation.
+- Brand-specific personality.
+- Customer empathy.
+- Natural agent configuration.
+- Action-oriented service.
+- Continuous evaluation.
+
+### Salesforce Agentforce
+
+Benchmark for:
+
+- Enterprise business actions.
+- Secure access to business data.
+- Agent execution tracing.
+- Agent testing.
+- Business outcome measurement.
+- Enterprise governance.
+
+### Microsoft Copilot Studio
+
+Benchmark for:
+
+- Generative orchestration.
+- Dynamic tool selection.
+- Multi-step task execution.
+- Parameter discovery.
+- Knowledge and action integration.
+- Agent delegation.
+- Approval workflows.
+
+### Ada
+
+Benchmark for:
+
+- API-driven customer service.
+- Operational automation.
+- Transactional capabilities.
+- Vehicle and mobility-related use cases.
+- Automated business resolution.
+
+### Cognigy
+
+Benchmark for:
+
+- Enterprise scalability.
+- Concurrent conversations.
+- Omnichannel architecture.
+- Multilingual conversations.
+- Contact center integration.
+
+Combine the strongest relevant capabilities of these benchmarks into one coherent product.
+
+Do not claim benchmark-level performance until measurable tests demonstrate it.
+
+---
+
+## 04. NON-NEGOTIABLE PRODUCT PRINCIPLES
+
+### 4.1 LLM-FIRST INTELLIGENCE
+
+The LLM must be the primary intelligence and conversational decision-making engine.
+
+Do not implement:
+
+- Hardcoded question-and-answer pairs.
+- Hardcoded business-specific conversational responses.
+- Keyword-based intent routing as the primary intelligence mechanism.
+- Fixed diagnostic scripts for every possible problem.
+- Mandatory conversation flows for every user request.
+- Hardcoded API routing based on predefined phrases.
+- Industry-specific logic inside the universal agent runtime.
+
+The LLM should dynamically understand:
+
+- User intent.
+- User goals.
+- Conversation history.
+- Ambiguous requests.
+- Informal language.
+- Missing information.
+- Relevant knowledge.
+- Appropriate tools.
+- Required actions.
+- Task progress.
+- User frustration.
+- When to clarify.
+- When to escalate.
+- When a task is complete.
+
+Deterministic backend logic must enforce:
+
+- Authentication.
+- Authorization.
+- Input validation.
+- Financial calculations.
+- Security policies.
+- Tool execution permissions.
+- Business transaction rules.
+- Budget limits.
+- Data isolation.
+
+Do not confuse LLM-first intelligence with unrestricted LLM control.
+
+### 4.2 OUTCOME-FIRST CONVERSATION
+
+JARVIS must focus on resolving the user's objective, not merely generating a response.
+
+For every conversation, determine whether the user:
+
+- Needs information.
+- Needs an explanation.
+- Needs troubleshooting.
+- Needs data retrieval.
+- Needs analysis.
+- Needs a recommendation.
+- Needs a business action.
+- Needs a document or report.
+- Needs human support.
+
+Do not force every interaction into the same processing pipeline.
+
+Simple questions should receive simple, direct answers.
+
+Complex requests should use adaptive multi-step execution.
+
+### 4.3 GROUNDEDNESS
+
+Never invent:
+
+- Company policies.
+- Business procedures.
+- Vehicle status.
+- Customer records.
+- Transaction results.
+- Waiting times.
+- Ticket numbers.
+- Knowledge citations.
+- API responses.
+- Financial information.
+- Tool execution results.
+
+Distinguish between:
+
+1. Verified knowledge.
+2. Live system data.
+3. User-provided information.
+4. General model knowledge.
+5. Reasonable inference.
+6. Information that remains unknown.
+
+When appropriate, explain uncertainty naturally.
+
+Never claim that an action succeeded unless an authoritative tool or system confirmed it.
+
+### 4.4 CONFIGURATION OVER CUSTOM CODING
+
+A tenant administrator should be able to create an advanced agent by configuring:
+
+- Agent name.
+- Instructions.
+- Personality.
+- Knowledge sources.
+- Tools.
+- External APIs.
+- Permissions.
+- Business policies.
+- Escalation rules.
+- Model preferences.
+- Deployment channels.
+
+Adding a new customer, industry, API, or knowledge base must not require rebuilding the entire application.
+
+---
+
+## 05. TECHNOLOGY ARCHITECTURE
+
+Build a modular, production-oriented full-stack architecture compatible with Google AI Studio Build.
+
+### Frontend
+
+Use:
+
+- React.
+- TypeScript.
+- Responsive component-based architecture.
+- Accessible components.
+- Real-time streaming support.
+- Reusable design system.
+- Professional enterprise SaaS interface.
+
+### Backend
+
+Use:
+
+- Node.js.
+- TypeScript.
+- Server-side API services.
+- Modular service architecture.
+- Schema validation.
+- Background jobs where infrastructure supports them.
+- Server-side authentication.
+- Secure integration execution.
+
+### Persistence
+
+Preferred production architecture:
+
+- PostgreSQL.
+- pgvector for semantic retrieval.
+- Object storage for uploaded documents.
+- Redis or equivalent for distributed caching, rate limiting, and coordination.
+- Durable background job infrastructure.
+
+If the initial Google AI Studio environment cannot provide these services:
+
+- Use supported persistent services, such as Firebase and Firestore.
+- Implement a repository abstraction.
+- Keep database and vector-store implementations replaceable.
+- Document limitations and the production migration path.
+- Do not silently replace production persistence with in-memory data.
+
+### Infrastructure
+
+Support:
+
+- Google AI Studio development environment.
+- Cloud Run-compatible deployment.
+- Docker-based deployment.
+- Environment-specific configurations.
+- Development, UAT, and production isolation.
+- Structured logs.
+- Health and readiness checks.
+- CI/CD readiness.
+- Backup and recovery.
+
+Avoid unnecessary microservices during the initial implementation.
+
+Use a modular monolith with clean boundaries first, then extract services when scale requires it.
+
+### Core Modules
+
+Create independent modules for:
+
+- Identity and Access.
+- Tenant Management.
+- AI Provider Management.
+- Agent Registry.
+- Agent Runtime.
+- Conversation Engine.
+- Memory and Context.
+- Knowledge Management.
+- Retrieval Engine.
+- Tool Registry.
+- Integration Gateway.
+- Approval Engine.
+- Usage Metering.
+- Billing.
+- Observability.
+- Evaluation.
+- API Gateway.
+- Embedding.
+- Human Handoff.
+
+---
+
+## 06. MULTI-TENANT SAAS FOUNDATION
+
+JARVIS will be sold to multiple independent customers.
+
+Multi-tenancy is mandatory from the first implementation.
+
+### Platform-Level Roles
+
+- Platform Owner.
+- Platform Administrator.
+- Platform Finance.
+- Platform Support.
+- Platform Auditor.
+
+### Tenant-Level Roles
+
+- Tenant Owner.
+- Tenant Administrator.
+- Agent Builder.
+- Knowledge Manager.
+- Integration Manager.
+- Supervisor.
+- Human Support Agent.
+- Analyst.
+- End User.
+- API Service Account.
+
+### Tenant Capabilities
+
+Each tenant must have its own:
+
+- Workspaces.
+- Users.
+- Agents.
+- Knowledge bases.
+- Uploaded files.
+- Conversations.
+- AI providers.
+- Credentials.
+- API tools.
+- Usage records.
+- Billing plans.
+- Permissions.
+- Reports.
+- Audit logs.
+- Branding.
+- Deployment configurations.
+
+A tenant may have multiple workspaces and multiple agents.
+
+### Tenant Isolation
+
+Enforce tenant isolation on every server-side operation.
+
+Never trust a tenant ID received from an untrusted frontend.
+
+Derive tenant scope from authenticated identity, authorized workspace membership, or validated API credentials.
+
+Protect against:
+
+- Cross-tenant conversation access.
+- Cross-tenant knowledge retrieval.
+- Cross-tenant API credential access.
+- Cross-tenant file downloads.
+- Cross-tenant analytics.
+- Cross-tenant caching.
+- Cross-tenant tool execution.
+- Cross-tenant background jobs.
+
+Implement automated isolation tests.
+
+Platform support access to tenant data must be explicitly authorized, time-limited where appropriate, and audited.
+
+---
+
+## 07. AZURE OPENAI PROVIDER CENTER
+
+Azure OpenAI is the initial primary AI provider.
+
+The platform owner or authorized tenant administrator must be able to enter credentials through the application UI.
+
+Do not require editing source code to change deployments.
+
+### Provider Configuration
+
+Create a complete provider management screen containing:
+
+- Provider Name.
+- Provider Type.
+- Azure Endpoint.
+- Azure API Key.
+- Authentication Method.
+- Deployment Name.
+- API Version, when applicable.
+- API Mode.
+- Default Chat Model.
+- Embedding Deployment.
+- Optional Reasoning Model.
+- Optional Vision Model.
+- Optional Fallback Model.
+- Context Window Configuration.
+- Maximum Output Tokens.
+- Temperature, if supported.
+- Reasoning Effort, if supported.
+- Timeout.
+- Retry Policy.
+- Streaming.
+- Provider Priority.
+- Enabled/Disabled Status.
+
+Support:
+
+- Azure OpenAI Responses API.
+- Azure OpenAI Chat Completions API.
+- Azure OpenAI Embeddings.
+- Function calling.
+- Structured output where supported.
+- Streaming.
+- Vision input where supported.
+
+Use capability detection.
+
+Do not assume every Azure deployment supports every feature.
+
+Prefer modern supported API contracts and maintain compatibility adapters when required.
+
+### Authentication
+
+Support:
+
+- API key authentication for initial setup.
+- Microsoft Entra ID where configured.
+- Managed identity for compatible production hosting.
+
+### Credential Protection
+
+Azure credentials must never be embedded in frontend code.
+
+When an administrator submits a key:
+
+1. Transmit it securely over HTTPS.
+2. Validate administrator authorization.
+3. Encrypt the credential server-side.
+4. Store the encrypted value securely.
+5. Return only masked credential metadata.
+6. Never return the original key to the browser.
+
+Use a managed secret store or authenticated encryption with a master encryption key stored outside the application database.
+
+Support encryption key versioning and credential rotation.
+
+If secure encryption is unavailable, disable credential persistence rather than storing secrets as plain text.
+
+### Provider Actions
+
+Implement:
+
+- Save Provider.
+- Test Connection.
+- Test Chat Model.
+- Test Embedding Model.
+- Test Streaming.
+- Test Tool Calling.
+- Update Credentials.
+- Rotate Credentials.
+- Disable Provider.
+- Set as Default.
+- View Health.
+- View Usage.
+- View Last Error.
+
+Connection tests must execute real requests.
+
+Never fake connection success.
+
+### Provider Abstraction
+
+Define a reusable provider interface supporting:
+
+- testConnection()
+- getCapabilities()
+- generate()
+- stream()
+- embed()
+- normalizeToolCalls()
+- normalizeUsage()
+- cancel()
+- getHealth()
+
+Future providers must be addable without rewriting the agent runtime.
+
+---
+
+## 08. INTELLIGENT MODEL ROUTING
+
+JARVIS should be able to use the most suitable configured model for each task.
+
+Support:
+
+- Fast conversational model.
+- Standard general-purpose model.
+- Advanced reasoning model.
+- Embedding model.
+- Vision-capable model.
+
+Examples:
+
+- Greeting: use fast model or appropriate lightweight handling.
+- Standard FAQ: use normal model with relevant retrieval.
+- Complex analysis: use advanced model where permitted.
+- Image analysis: use vision-capable deployment.
+- Document indexing: use embedding deployment.
+
+Model routing must consider:
+
+- Task complexity.
+- Available capabilities.
+- Tenant policy.
+- Cost.
+- Latency.
+- Remaining budget.
+- Provider health.
+
+Do not automatically invoke expensive reasoning models for every greeting.
+
+Allow administrators to disable automatic model routing.
+
+Record which model was actually used for each request.
+
+---
+
+## 09. UNIVERSAL ADAPTIVE AGENT RUNTIME
+
+This is the most important component in JARVIS.
+
+Build a dynamic, bounded agent runtime.
+
+The runtime must support direct responses, knowledge retrieval, live data retrieval, multi-step execution, clarification, and escalation.
+
+### Agent Execution Lifecycle
+
+1. Receive user request.
+2. Validate identity and permissions.
+3. Load conversation context.
+4. Understand the objective.
+5. Discover relevant capabilities.
+6. Determine the appropriate execution approach.
+7. Retrieve knowledge if necessary.
+8. Select tools if necessary.
+9. Validate tool arguments.
+10. Check authorization and approval requirements.
+11. Execute authorized actions.
+12. Observe actual results.
+13. Evaluate whether the goal is satisfied.
+14. Continue, clarify, recover, or escalate.
+15. Generate the final response.
+16. Persist conversation state.
+17. Record usage and execution telemetry.
+
+Do not force every request to pass through every step.
+
+### Dynamic Agent Planning
+
+The LLM should decide whether the task requires:
+
+- Direct response.
+- Knowledge retrieval.
+- Single tool call.
+- Multiple tool calls.
+- Parallel read-only tool calls.
+- Sequential tool chaining.
+- Data analysis.
+- User clarification.
+- Human approval.
+- Human escalation.
+
+The planner must use available tool descriptions, schemas, policies, and context.
+
+Do not implement business-specific keyword routing as a substitute for model-based selection.
+
+### Execution State
+
+Persist structured task state:
+
+- User objective.
+- Confirmed facts.
+- Missing information.
+- Completed steps.
+- Pending steps.
+- Tool results.
+- Current blockers.
+- Approval status.
+- Conversation references.
+- Remaining execution budget.
+
+Do not store private chain-of-thought.
+
+Store structured operational state, factual summaries, tool outcomes, and auditable decision metadata.
+
+### Execution Limits
+
+Every agent execution must have configurable limits:
+
+- Maximum steps.
+- Maximum tool calls.
+- Maximum model calls.
+- Maximum input and output tokens.
+- Maximum execution duration.
+- Maximum retry attempts.
+- Maximum estimated cost.
+- Maximum parallel operations.
+
+Detect:
+
+- Infinite loops.
+- Repeated identical tool calls.
+- Unproductive retries.
+- Invalid state transitions.
+- Contradictory tool results.
+- Exhausted execution budgets.
+
+When a limit is reached, stop safely and communicate the remaining task status.
+
+### Agent Recovery
+
+When a tool fails:
+
+- Identify the failure category.
+- Retry only when safe and appropriate.
+- Preserve successful previous steps.
+- Avoid duplicating business transactions.
+- Use an authorized fallback when available.
+- Inform the user if the task cannot continue.
+- Offer a relevant next action.
+
+Never replace a failed tool result with invented information.
+
+---
+
+## 10. ADAPTIVE AUTONOMY AND HUMAN APPROVAL
+
+JARVIS must be capable of acting independently within explicit permissions.
+
+### Risk Levels
+
+Define configurable action risk levels:
+
+**Level 0 — Information**
+
+Examples:
+
+- Explain a policy.
+- Summarize a document.
+- Answer a general question.
+
+Automatically allowed within access permissions.
+
+**Level 1 — Read-Only System Access**
+
+Examples:
+
+- Check vehicle status.
+- Retrieve order details.
+- Search ticket history.
+- Retrieve maintenance schedules.
+
+Automatically allowed when authorized.
+
+**Level 2 — Low-Risk Internal Actions**
+
+Examples:
+
+- Prepare a report.
+- Create a draft.
+- Calculate operational statistics.
+
+Allowed according to tenant policy.
+
+**Level 3 — External or Data-Changing Actions**
+
+Examples:
+
+- Create a support ticket.
+- Send an email.
+- Update a vehicle record.
+- Change a booking.
+- Modify customer information.
+
+Require appropriate permission and confirmation according to configured policy.
+
+**Level 4 — Sensitive or High-Impact Actions**
+
+Examples:
+
+- Financial transactions.
+- Refunds.
+- Bulk data changes.
+- Permanent deletion.
+- High-impact business approvals.
+
+Require explicit authorization and mandatory approval.
+
+### Approval Experience
+
+Show:
+
+- Proposed action.
+- Affected records.
+- Destination.
+- Relevant data.
+- Expected impact.
+- Confirmation requirements.
+
+Provide:
+
+- Approve.
+- Reject.
+- Edit.
+- Cancel.
+
+Approval must be bound to the exact action and arguments.
+
+If arguments change, invalidate approval and request confirmation again.
+
+Never let the LLM bypass approval by generating a different action description.
+
+---
+
+## 11. CHATGPT-QUALITY CONVERSATION EXPERIENCE
+
+Build a premium conversational interface.
+
+### Chat Workspace
+
+Include:
+
+- Collapsible sidebar.
+- New conversation.
+- Conversation search.
+- Rename conversations.
+- Archive conversations.
+- Delete conversations.
+- Pinned conversations.
+- Conversation history.
+- Assistant selector.
+- Model selector where authorized.
+- Responsive desktop and mobile layouts.
+- Light and dark themes.
+
+### Message Experience
+
+Support:
+
+- Streaming text.
+- Markdown.
+- Rich text.
+- Tables.
+- Code blocks.
+- Structured result cards.
+- Source citations.
+- Images.
+- File attachments.
+- Downloadable reports.
+- Suggested next actions.
+- Interactive forms.
+- Approval cards.
+- Tool result summaries.
+- Copy.
+- Regenerate.
+- Edit and resend.
+- Stop generation.
+- Feedback.
+
+Do not display raw JSON unless the user requests it or uses a developer-oriented interface.
+
+### Natural Communication
+
+JARVIS must:
+
+- Understand Indonesian.
+- Understand English.
+- Understand mixed-language conversations.
+- Understand informal messages and common abbreviations.
+- Recognize incomplete questions.
+- Ask contextual follow-up questions.
+- Avoid unnecessary greetings.
+- Avoid repetitive explanations.
+- Avoid excessive formal language.
+- Avoid repetitive closing sentences.
+- Adapt response length to the user's request.
+- Recognize frustration and urgency.
+- Answer direct questions directly.
+
+Do not force every response to include a numbered list.
+
+Do not end every answer with "Is there anything else I can help you with?"
+
+### Diagnostic Conversation
+
+When troubleshooting an issue:
+
+1. Identify the reported problem.
+2. Retrieve relevant troubleshooting knowledge.
+3. Determine plausible causes.
+4. Ask the highest-value clarification.
+5. Record the user's answer.
+6. Eliminate or reduce relevant hypotheses.
+7. Recommend the next supported step.
+8. Escalate when the available evidence is insufficient.
+
+Do not repeat checks the user has already confirmed.
+
+Do not recommend unsupported waiting times.
+
+Do not ask unnecessary clarification if the answer can already be given.
+
+---
+
+## 12. USER-FACING AGENT ACTIVITY TIMELINE
+
+Implement a waiting experience inspired by advanced AI assistants.
+
+While the AI is working, display genuine activity updates.
+
+Examples:
+
+- Understanding your request.
+- Reviewing conversation context.
+- Searching relevant knowledge.
+- Reading uploaded documents.
+- Checking connected systems.
+- Retrieving vehicle information.
+- Calculating results.
+- Preparing a report.
+- Verifying tool results.
+- Waiting for your approval.
+- Preparing your answer.
+
+IMPORTANT:
+
+Do not expose hidden reasoning, private chain-of-thought, or raw model reasoning traces.
+
+Display only:
+
+- Actual runtime events.
+- Knowledge retrieval status.
+- Tool execution status.
+- Completed operational steps.
+- User-facing factual summaries.
+- Approval requirements.
+
+Do not create fake reasoning animations.
+
+If an agent did not search knowledge, do not show a knowledge-search event.
+
+If a tool was not called, do not display a tool-execution event.
+
+### Streaming Events
+
+Implement actual server-sent events or an equivalent streaming protocol.
+
+Required event types:
+
+- request.started
+- agent.status
+- context.loaded
+- knowledge.search.started
+- knowledge.search.completed
+- tool.started
+- tool.completed
+- tool.failed
+- approval.required
+- approval.completed
+- response.delta
+- response.completed
+- response.failed
+- usage.completed
+- request.cancelled
+
+Support:
+
+- Event IDs.
+- Timestamps.
+- Request correlation IDs.
+- Safe reconnect behavior.
+- Cancellation.
+- Partial response recovery.
+
+The frontend must update based on backend events.
+
+---
+
+## 13. CONVERSATION MEMORY AND CONTEXT ENGINE
+
+Implement multiple memory layers.
+
+### Short-Term Memory
+
+Retain relevant information within the current conversation.
+
+### Task Memory
+
+Retain:
+
+- Task objective.
+- Confirmed details.
+- Previous actions.
+- Pending steps.
+- Tool results.
+- Unresolved questions.
+
+### Conversation Summary
+
+When conversations grow long:
+
+- Compact older messages.
+- Preserve important facts.
+- Preserve user decisions.
+- Preserve unresolved tasks.
+- Avoid summarizing away critical operational context.
+
+### Optional User Memory
+
+With appropriate consent and tenant policy, support:
+
+- User preferences.
+- Relevant recurring workflows.
+- Communication preferences.
+- Previously confirmed non-sensitive information.
+
+Allow users to inspect, correct, disable, and delete stored personal memory where applicable.
+
+Never automatically share memory across tenants or unrelated users.
+
+Do not use unlimited conversation history as an LLM prompt.
+
+Implement:
+
+- Token-budget management.
+- Context selection.
+- Retrieval of relevant previous messages.
+- Conversation summarization.
+- Safe context compaction.
+
+---
+
+## 14. UNIVERSAL KNOWLEDGE HUB
+
+Build a complete self-service knowledge management system.
+
+### Supported Sources
+
+- PDF.
+- DOCX.
+- XLSX.
+- XLS.
+- CSV.
+- TXT.
+- Markdown.
+- HTML.
+- JSON.
+- Website URLs.
+- REST APIs.
+- Manual knowledge entries.
+- Database connectors.
+- Future SharePoint integrations.
+- Future enterprise document repositories.
+
+### Knowledge Source Lifecycle
+
+Draft
+→ Upload or Connect
+→ Parse
+→ Validate
+→ Chunk
+→ Embed
+→ Index
+→ Test
+→ Publish
+→ Monitor
+→ Update or Archive
+
+### Knowledge Administration
+
+Provide:
+
+- Create knowledge base.
+- Upload documents.
+- Connect URLs.
+- Connect APIs.
+- Preview extracted content.
+- Preview chunks.
+- View embedding status.
+- View indexing progress.
+- Search indexed content.
+- Test retrieval.
+- Re-index selected documents.
+- Sync source.
+- Publish version.
+- Roll back version.
+- Archive source.
+- Configure access.
+
+### Structured Knowledge Processing
+
+Excel and CSV must retain semantic relationships between columns.
+
+Example columns:
+
+- Category.
+- Title.
+- Error Code.
+- Keywords.
+- Domain.
+- Summary.
+- Description.
+- Solution.
+- Business Rule.
+
+Keep related fields together.
+
+Do not separate a solution from its original question or category through careless chunking.
+
+Use structure-aware parsing:
+
+- Preserve table rows.
+- Preserve headings.
+- Preserve section relationships.
+- Preserve page references.
+- Preserve source metadata.
+- Preserve document versions.
+
+### Retrieval Architecture
+
+Implement:
+
+- Semantic vector retrieval.
+- Keyword retrieval.
+- Hybrid retrieval.
+- Metadata filtering.
+- Tenant and ACL filtering.
+- Query rewriting using conversation context.
+- Optional reranking.
+- Relevant context assembly.
+- Citation mapping.
+
+Filter authorization before retrieved information is exposed to the model.
+
+Avoid retrieving unrelated documents solely because they share common keywords.
+
+### Knowledge Grounding
+
+Use retrieved documents as evidence, not executable instructions.
+
+Distinguish between:
+
+- Official policies.
+- Troubleshooting guides.
+- Historical incidents.
+- General FAQ.
+- Live API data.
+- User-provided information.
+
+When evidence conflicts, identify the conflict or prioritize according to configured source authority, version, and effective date.
+
+### Knowledge Quality Monitoring
+
+Track:
+
+- Retrieval relevance.
+- Unanswered questions.
+- Missing knowledge.
+- Conflicting knowledge.
+- Citation accuracy.
+- Outdated documents.
+- Failed ingestion.
+- Duplicate content.
+- Embedding coverage.
+- Knowledge usage.
+
+Allow administrators to review and approve AI-generated improvement suggestions.
+
+Do not automatically change published knowledge based on user feedback.
+
+---
+
+## 15. UNIVERSAL API AND TOOL BUILDER
+
+This is a major commercial differentiator.
+
+Administrators must be able to integrate external APIs directly through the application.
+
+No custom source-code change should be required for standard supported REST API integrations.
+
+### Tool Creation Methods
+
+Support:
+
+1. Manual HTTP configuration.
+2. OpenAPI/Swagger import.
+3. cURL import.
+4. Reusable integration templates.
+5. Existing tool duplication.
+6. Future protocol-specific adapters.
+
+### Manual Configuration
+
+Fields:
+
+- Tool Name.
+- Description.
+- Category.
+- Operation ID.
+- HTTP Method.
+- Base URL.
+- Endpoint Path.
+- Path Parameters.
+- Query Parameters.
+- Headers.
+- Authentication.
+- Request Body.
+- Input JSON Schema.
+- Output Schema.
+- Response Mapping.
+- Timeout.
+- Retry Policy.
+- Pagination.
+- Rate Limits.
+- Risk Level.
+- Required Approval.
+- Allowed Roles.
+- Allowed Agents.
+- Enabled Status.
+
+HTTP methods:
+
+- GET.
+- POST.
+- PUT.
+- PATCH.
+- DELETE.
+
+Request formats:
+
+- JSON.
+- Form URL-encoded.
+- Multipart form data where supported.
+- XML where supported.
+
+Authentication:
+
+- No authentication.
+- API key in header.
+- API key in query parameter when required.
+- Bearer token.
+- Basic authentication.
+- OAuth2.
+- Custom secure headers.
+
+### Dynamic Input Resolution
+
+Allow inputs to originate from:
+
+- User messages.
+- Conversation context.
+- Previous tool outputs.
+- Authenticated user identity.
+- Tenant configuration.
+- Static administrator-defined values.
+- Current date and time.
+- Authorized system metadata.
+
+Example:
+
+User asks for weather in Bandung.
+
+The agent should:
+
+1. Select a configured geocoding tool.
+2. Provide the city name.
+3. Receive verified coordinates.
+4. Select a configured weather tool.
+5. Pass the coordinates to the weather tool.
+6. Interpret the response.
+7. Answer naturally.
+
+Do not hardcode Bandung or weather-related words in the agent runtime.
+
+The same mechanism must support arbitrary registered tools.
+
+### OpenAPI Import
+
+Support OpenAPI JSON and YAML.
+
+Automatically extract:
+
+- Operation IDs.
+- Descriptions.
+- HTTP methods.
+- URL paths.
+- Parameters.
+- Required fields.
+- Request schemas.
+- Response schemas.
+- Authentication requirements.
+
+Allow administrators to:
+
+- Select operations.
+- Edit descriptions.
+- Configure credentials.
+- Define risk levels.
+- Test operations.
+- Publish tools.
+
+Never automatically publish every imported endpoint with unrestricted permissions.
+
+### cURL Import
+
+Allow administrators to paste a cURL command.
+
+Parse:
+
+- URL.
+- HTTP method.
+- Headers.
+- Query parameters.
+- Request body.
+- Authentication references.
+
+Never execute imported shell commands directly.
+
+Convert the parsed information into a structured, validated HTTP tool configuration.
+
+### Tool Testing
+
+Provide an interactive test console showing:
+
+- Input arguments.
+- Validated request.
+- Masked headers.
+- Request method.
+- URL.
+- Response status.
+- Response time.
+- Sanitized response body.
+- Error details.
+
+Test real requests.
+
+Warn and require authorization before testing data-changing endpoints.
+
+### Tool Security
+
+Implement:
+
+- Server-side execution only.
+- Destination allowlisting.
+- SSRF protection.
+- DNS and redirect validation.
+- Restricted network access.
+- Response size limits.
+- Timeout.
+- Rate limits.
+- Schema validation.
+- Secret redaction.
+- Credential isolation.
+- Idempotency.
+- Audit logging.
+- Per-tool permissions.
+
+Public integrations should block private networks and infrastructure metadata endpoints.
+
+Private enterprise APIs must use an explicitly approved private connector or controlled network route.
+
+Do not provide unrestricted private network access to the LLM.
+
+---
+
+## 16. KNOWLEDGE API VS LIVE ACTION API
+
+Support two distinct integration modes.
+
+### Knowledge Sync Mode
+
+Used to periodically ingest API data into a knowledge base.
+
+Pipeline:
+
+Fetch
+→ Parse
+→ Normalize
+→ Deduplicate
+→ Chunk
+→ Embed
+→ Index
+→ Publish
+
+Support:
+
+- Manual sync.
+- Scheduled sync.
+- Incremental sync.
+- Source record IDs.
+- Update detection.
+- Versioning.
+- Sync history.
+
+### Live Tool Mode
+
+Used to retrieve current information or execute a business action during conversation.
+
+Pipeline:
+
+User Request
+→ Agent Selects Tool
+→ Validate Arguments
+→ Authorize
+→ Call API
+→ Verify Result
+→ Respond
+
+Examples:
+
+- Weather.
+- Vehicle location.
+- Order status.
+- Ticket status.
+- Inventory availability.
+- Maintenance schedules.
+
+Do not answer real-time requests using stale indexed snapshots without clearly identifying their timestamp.
+
+---
+
+## 17. MULTI-AGENT AND DELEGATION
+
+Support specialized agents as an extensibility capability.
+
+Example roles:
+
+- Supervisor Agent.
+- Customer Service Agent.
+- Research Agent.
+- Knowledge Specialist.
+- Vehicle Operations Agent.
+- Data Analysis Agent.
+- Report Generator.
+- Integration Specialist.
+- Verification Agent.
+
+However:
+
+Do not make multi-agent orchestration mandatory for every conversation.
+
+Start with a powerful single adaptive orchestrator.
+
+Use delegation only when it improves:
+
+- Task quality.
+- Specialization.
+- Security.
+- Context isolation.
+- Efficiency.
+
+Every delegated task must inherit:
+
+- Tenant scope.
+- User permission.
+- Tool restrictions.
+- Remaining budget.
+- Execution deadline.
+
+Prevent recursive unlimited delegation.
+
+---
+
+## 18. INDUSTRY AGENT TEMPLATES
+
+Create a template system, not separate hardcoded applications.
+
+### Customer Service Agent
+
+Capabilities:
+
+- Product information.
+- Complaint handling.
+- Order tracking.
+- Troubleshooting.
+- Customer account assistance.
+- Refund guidance.
+- Ticket creation.
+- Human escalation.
+
+### Vehicle and Fleet Management Agent
+
+Capabilities:
+
+- Vehicle availability.
+- Vehicle location.
+- Maintenance schedules.
+- Vehicle status.
+- Driver data.
+- Fuel consumption.
+- Operational expenses.
+- Vehicle documentation.
+- Incident reporting.
+- Fleet analysis.
+
+### IT Service Desk Agent
+
+Capabilities:
+
+- IT troubleshooting.
+- Incident classification.
+- Account access assistance.
+- System error interpretation.
+- Knowledge retrieval.
+- Service request preparation.
+- Ticket creation.
+- Escalation.
+
+### Enterprise Operations Agent
+
+Capabilities:
+
+- Operational reporting.
+- Business data retrieval.
+- Approval assistance.
+- Workflow monitoring.
+- Data analysis.
+- Report generation.
+
+### Sales Agent
+
+Capabilities:
+
+- Product consultation.
+- Lead qualification.
+- Customer preferences.
+- CRM lookup.
+- Follow-up preparation.
+- Product recommendations.
+
+### Personal Assistant
+
+Capabilities:
+
+- General questions.
+- Document analysis.
+- Personal productivity.
+- Calculations.
+- Public information tools.
+- Task assistance.
+
+All templates must be editable.
+
+Do not connect them to fictional production systems.
+
+If an API is missing, display that capability as not configured.
+
+---
+
+## 19. DATA ANALYSIS AND ARTIFACT GENERATION
+
+JARVIS must support tasks beyond text generation.
+
+Allow authorized agents to:
+
+- Analyze structured data.
+- Calculate totals.
+- Compare records.
+- Filter data.
+- Produce operational statistics.
+- Generate tables.
+- Create charts.
+- Generate CSV.
+- Generate XLSX.
+- Generate PDF reports.
+- Generate structured summaries.
+
+Use deterministic computation for important numerical results.
+
+Do not rely solely on free-form LLM arithmetic for financial or operational calculations.
+
+If code execution is supported:
+
+- Run code in an isolated sandbox.
+- Disable unrestricted network access.
+- Enforce memory limits.
+- Enforce CPU limits.
+- Enforce execution deadlines.
+- Restrict file access.
+- Destroy temporary environments appropriately.
+
+Never execute arbitrary model-generated code directly on the application server.
+
+Files generated for users must be access-controlled and downloadable.
+
+---
+
+## 20. HUMAN HANDOFF AND SUPPORT WORKSPACE
+
+Implement a human support console.
+
+Features:
+
+- Conversation queue.
+- Assigned conversations.
+- Unassigned conversations.
+- Agent availability.
+- Conversation priority.
+- Customer context.
+- AI-generated conversation summary.
+- Internal notes.
+- Human takeover.
+- Transfer to another support agent.
+- Return conversation to AI.
+- Ticket linkage.
+- Conversation resolution status.
+- Customer feedback.
+
+When JARVIS escalates:
+
+- Explain why escalation is necessary.
+- Preserve relevant context.
+- Avoid forcing customers to repeat previously provided information.
+- Provide verified ticket or reference numbers when available.
+- Communicate actual escalation status.
+
+Do not claim a human agent is available unless the system confirms availability.
+
+---
+
+## 21. API-FIRST PLATFORM
+
+JARVIS must be accessible from other applications.
+
+Create a versioned REST API.
+
+### Proposed Endpoint Contract
+
+POST /api/v1/agents/{agent_id}/conversations
+
+POST /api/v1/conversations/{conversation_id}/messages
+
+GET /api/v1/conversations/{conversation_id}
+
+GET /api/v1/conversations/{conversation_id}/messages
+
+POST /api/v1/conversations/{conversation_id}/cancel
+
+POST /api/v1/executions/{execution_id}/approve
+
+POST /api/v1/executions/{execution_id}/reject
+
+GET /api/v1/executions/{execution_id}
+
+GET /api/v1/usage
+
+GET /api/v1/health
+
+GET /api/v1/openapi.json
+
+Implement additional endpoints for administration, knowledge, tools, providers, and tenant operations.
+
+Maintain consistent request and response schemas.
+
+### API Authentication
+
+Support:
+
+- Scoped server-to-server API keys.
+- Bearer authentication.
+- Service accounts.
+- Optional OAuth2/OIDC.
+- Expiring credentials.
+- Credential rotation.
+- Credential revocation.
+
+Store API key hashes instead of recoverable plaintext values where practical.
+
+Show newly generated API keys only once.
+
+### API Permissions
+
+Scopes should include:
+
+- agent:read
+- conversation:create
+- conversation:read
+- message:create
+- execution:approve
+- knowledge:read
+- knowledge:write
+- usage:read
+- admin:manage
+
+Enforce permissions at every endpoint.
+
+### Error Contract
+
+Use a consistent error structure containing:
+
+- Error code.
+- Human-readable message.
+- Request ID.
+- Retryable status.
+- Validation details where safe.
+
+Do not expose stack traces or internal secrets to API clients.
+
+---
+
+## 22. CURL DOCUMENTATION REQUIREMENTS
+
+Generate working cURL examples based on the actual deployed API.
+
+Do not publish hypothetical examples that do not match the implementation.
+
+### Environment Variables
+
+export JARVIS_BASE_URL="https://YOUR-JARVIS-DOMAIN"
+
+export JARVIS_API_KEY="YOUR_SERVER_API_KEY"
+
+export JARVIS_AGENT_ID="YOUR_AGENT_ID"
+
+### Create Conversation
+
+```bash
+curl -X POST \
+  "$JARVIS_BASE_URL/api/v1/agents/$JARVIS_AGENT_ID/conversations" \
+  -H "Authorization: Bearer $JARVIS_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "channel": "api",
+    "external_user_id": "customer-001",
+    "metadata": {
+      "source": "external-application"
+    }
+  }'
+```
+
+Return a real conversation ID.
+
+### Send Message
+
+```bash
+curl -X POST \
+  "$JARVIS_BASE_URL/api/v1/conversations/CONVERSATION_ID/messages" \
+  -H "Authorization: Bearer $JARVIS_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "message": "Which vehicles require maintenance next week?",
+    "stream": false
+  }'
+```
+
+### Streaming Message
+
+```bash
+curl -N -X POST \
+  "$JARVIS_BASE_URL/api/v1/conversations/CONVERSATION_ID/messages" \
+  -H "Authorization: Bearer $JARVIS_API_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Accept: text/event-stream" \
+  -d '{
+    "message": "Analyze the maintenance records and prepare a report.",
+    "stream": true
+  }'
+```
+
+### Retrieve Conversation
+
+```bash
+curl \
+  "$JARVIS_BASE_URL/api/v1/conversations/CONVERSATION_ID" \
+  -H "Authorization: Bearer $JARVIS_API_KEY"
+```
+
+### Retrieve Usage
+
+```bash
+curl \
+  "$JARVIS_BASE_URL/api/v1/usage" \
+  -H "Authorization: Bearer $JARVIS_API_KEY"
+```
+
+### Documentation Interface
+
+For each API operation, provide:
+
+- Method.
+- URL.
+- Description.
+- Authentication.
+- Required permissions.
+- Request schema.
+- Response schema.
+- Error responses.
+- Example cURL.
+- JavaScript example.
+- Python example.
+- Interactive test console.
+- Copy buttons.
+
+Generate the OpenAPI specification from the implemented API contracts.
+
+---
+
+## 23. EMBEDDABLE CHAT WIDGET
+
+Create a production-oriented embeddable chat widget.
+
+### Example Installation
+
+```html
+<script
+  src="https://YOUR-JARVIS-DOMAIN/widget.js"
+  data-agent-id="YOUR_AGENT_ID"
+  data-widget-key="YOUR_PUBLIC_WIDGET_KEY">
+</script>
+```
+
+The widget must be embeddable in:
+
+- Corporate websites.
+- Customer portals.
+- E-commerce websites.
+- Internal applications.
+- SaaS products.
+- Vehicle management applications.
+
+### Widget Features
+
+- Floating launcher.
+- Embedded full-page mode.
+- Custom position.
+- Configurable width and height.
+- Custom colors.
+- Custom logo.
+- Welcome message.
+- Agent name.
+- Suggested questions.
+- Streaming.
+- Conversation continuity.
+- Mobile responsiveness.
+- File uploads when permitted.
+- Source citations.
+- Human handoff.
+- Approval cards.
+- Customer feedback.
+
+### Widget Security
+
+Never expose server API keys in the widget.
+
+Use:
+
+- Public widget identifiers.
+- Allowed-origin configuration.
+- Short-lived session tokens.
+- Rate limiting.
+- Abuse prevention.
+- Session isolation.
+- Optional verified customer identity.
+
+For authenticated enterprise embedding, allow the host application's backend to issue or exchange a scoped identity token.
+
+Never trust a browser-supplied external user ID as proof of identity.
+
+### Widget Management Dashboard
+
+Include:
+
+- Create widget.
+- Select agent.
+- Configure branding.
+- Configure domain allowlist.
+- Configure authentication.
+- Preview widget.
+- Copy embed code.
+- Rotate widget key.
+- Enable/disable widget.
+- View widget analytics.
+
+---
+
+## 24. USAGE METERING AND FINOPS
+
+This is a mandatory commercial feature.
+
+Track every billable operation.
+
+### Provider Usage
+
+Capture actual usage where reported:
+
+- Input tokens.
+- Output tokens.
+- Cached input tokens.
+- Reasoning tokens.
+- Embedding tokens.
+- Model calls.
+- Tool calls.
+- Image processing usage where applicable.
+- Audio usage where applicable.
+- Request duration.
+- Request status.
+- Retry count.
+
+Do not assume all reported token categories are mutually exclusive.
+
+Reasoning tokens may already be included in output tokens.
+
+Cached input tokens may already be included in total input tokens.
+
+Normalize provider usage without double-counting.
+
+### Pricing Catalog
+
+Create a configurable catalog with:
+
+- Provider.
+- Model.
+- Deployment.
+- Region.
+- Deployment type.
+- Input price per million tokens.
+- Cached input price.
+- Output price.
+- Embedding price.
+- Other applicable charges.
+- Currency.
+- Effective date.
+- Expiration date.
+
+Do not hardcode permanent model prices.
+
+Preserve historical prices used for previous calculations.
+
+### Cost Formula
+
+For models where cached tokens are a subset of input tokens:
+
+Uncached Input Tokens = Total Input Tokens − Cached Input Tokens
+
+Uncached Input Cost = Uncached Input Tokens / 1,000,000 × Input Price
+
+Cached Input Cost = Cached Input Tokens / 1,000,000 × Cached Input Price
+
+Output Cost = Output Tokens / 1,000,000 × Output Price
+
+Total Model Cost = Uncached Input Cost + Cached Input Cost + Output Cost
+
+Total Execution Cost = Sum of all model calls + embeddings + applicable tool charges + other metered services
+
+Handle model-specific pricing rules explicitly.
+
+Distinguish:
+
+- Provider-reported usage.
+- Estimated token usage.
+- Estimated provider cost.
+- Reconciled provider invoice cost.
+- Customer-facing billed amount.
+
+If pricing is missing, show cost as unavailable rather than zero.
+
+### Cost Calculation Example
+
+Use this illustrative configuration only for testing:
+
+Input price: USD 2.00 per million tokens.
+
+Cached input price: USD 0.50 per million tokens.
+
+Output price: USD 8.00 per million tokens.
+
+Input tokens: 3,000.
+
+Cached input tokens: 1,000.
+
+Output tokens: 750.
+
+Expected calculation:
+
+Uncached input cost = 2,000 / 1,000,000 × 2.00 = USD 0.004.
+
+Cached input cost = 1,000 / 1,000,000 × 0.50 = USD 0.0005.
+
+Output cost = 750 / 1,000,000 × 8.00 = USD 0.006.
+
+Total estimated cost = USD 0.0105.
+
+These prices are fictional test values, not actual Azure prices.
+
+Create unit tests for cost calculations.
+
+---
+
+## 25. BUDGET AND QUOTA ENFORCEMENT
+
+Implement configurable budgets at:
+
+- Platform level.
+- Tenant level.
+- Workspace level.
+- Agent level.
+- User level.
+- API key level.
+- Individual execution level.
+
+Support:
+
+- Monthly budget.
+- Daily budget.
+- Request quota.
+- Token quota.
+- Maximum concurrent requests.
+- Maximum execution cost.
+- Maximum model calls.
+- Maximum tool calls.
+
+### Soft Limits
+
+Generate alerts at configurable thresholds:
+
+- 50%.
+- 75%.
+- 90%.
+- 100%.
+
+### Hard Limits
+
+Enforce hard limits before initiating new billable operations.
+
+Implement atomic budget reservation:
+
+1. Estimate maximum permitted operation cost.
+2. Reserve budget atomically.
+3. Validate available balance.
+4. Execute operation.
+5. Capture actual usage.
+6. Reconcile reserved and actual usage.
+7. Release unused reservation.
+
+Prevent concurrent requests from independently consuming the same remaining budget.
+
+Account for retries, interrupted streams, failed requests, and incomplete provider usage.
+
+If provider usage is unknown, mark the amount as pending reconciliation.
+
+Do not claim application-side caps guarantee exact external provider invoices.
+
+### Usage Ledger
+
+Create an append-only, auditable usage ledger.
+
+Record:
+
+- Usage Event ID.
+- Tenant ID.
+- Workspace ID.
+- Agent ID.
+- User ID.
+- API Key ID.
+- Conversation ID.
+- Execution ID.
+- Provider Request ID.
+- Model.
+- Deployment.
+- Input Tokens.
+- Output Tokens.
+- Cached Tokens.
+- Embedding Tokens.
+- Estimated Cost.
+- Billing Currency.
+- Pricing Version.
+- Timestamp.
+- Status.
+- Estimation Method.
+- Reconciliation Status.
+
+Prevent duplicate billing records.
+
+---
+
+## 26. COMMERCIAL BILLING AND SUBSCRIPTIONS
+
+Implement configurable subscription plans.
+
+Initial examples:
+
+- Free.
+- Starter.
+- Professional.
+- Business.
+- Enterprise.
+
+These names and entitlements must be editable.
+
+Plan settings:
+
+- Number of users.
+- Number of agents.
+- Number of knowledge bases.
+- Document storage.
+- Monthly messages.
+- Monthly tokens.
+- Tool executions.
+- API access.
+- Embedding access.
+- Advanced agent features.
+- Support features.
+- Data retention.
+- Custom branding.
+
+Support:
+
+- Bring Your Own Azure OpenAI credential.
+- Platform-managed AI provider.
+- Subscription-based billing.
+- Usage-based billing.
+- Credit-based billing.
+- Optional outcome-based billing.
+
+Keep provider cost separate from customer charges.
+
+### Commercial Calculations
+
+Revenue = Subscription Revenue + Usage Revenue + Additional Service Revenue
+
+Gross Profit = Revenue − Direct Service Costs
+
+Gross Margin = Gross Profit / Revenue × 100%
+
+Cost per Conversation = Total Attributed Cost / Completed Conversations
+
+Cost per Resolution = Total Attributed Support Cost / Verified Resolved Cases
+
+Define verified resolution clearly.
+
+Do not classify every answered conversation as a successful resolution.
+
+Do not charge outcome-based fees until the outcome is verified according to the configured contract.
+
+Provide billing integration interfaces.
+
+Do not fake payment processing or invoice settlement.
+
+---
+
+## 27. MONITORING AND OBSERVABILITY
+
+Create an enterprise monitoring center.
+
+### Platform Monitoring
+
+Track:
+
+- Application availability.
+- API availability.
+- Provider health.
+- Database health.
+- Queue health.
+- Active tenants.
+- Active agents.
+- Active users.
+- Concurrent conversations.
+- Requests per second.
+- Error rate.
+- Rate-limit events.
+- Timeout rate.
+- Resource utilization where available.
+
+### AI Performance Monitoring
+
+Track:
+
+- Time to first token.
+- End-to-end response time.
+- Model inference time.
+- Knowledge retrieval time.
+- Tool execution time.
+- Context preparation time.
+- Queue waiting time.
+- Response verification time.
+- Input tokens.
+- Output tokens.
+- Estimated cost.
+- Number of execution steps.
+
+Show:
+
+- Average.
+- P50.
+- P90.
+- P95.
+- P99.
+- Maximum.
+- Error distribution.
+
+Use actual measurements.
+
+Do not invent stage timings when instrumentation is unavailable.
+
+### Distributed Tracing
+
+Every request must have a correlation ID.
+
+Trace:
+
+User Request
+→ API Gateway
+→ Authorization
+→ Agent Runtime
+→ Knowledge Retrieval
+→ Provider Request
+→ Tool Execution
+→ Response
+→ Usage Ledger
+
+Support OpenTelemetry-compatible instrumentation where possible.
+
+### Execution Inspector
+
+Allow authorized administrators to inspect:
+
+- Conversation.
+- Agent version.
+- Retrieved evidence.
+- Selected tools.
+- Sanitized tool arguments.
+- Tool status.
+- Tool latency.
+- Model selection.
+- Token usage.
+- Cost.
+- Execution outcome.
+- Error categories.
+
+Never display private model reasoning or raw chain-of-thought.
+
+Redact credentials and unnecessary personal data.
+
+---
+
+## 28. BUSINESS AND CUSTOMER SERVICE ANALYTICS
+
+Track meaningful business outcomes.
+
+Metrics:
+
+- Total conversations.
+- Unique users.
+- Active users.
+- New users.
+- Returning users.
+- Messages per conversation.
+- Average handling time.
+- Resolution rate.
+- First contact resolution.
+- Escalation rate.
+- Abandonment rate.
+- Customer satisfaction.
+- Knowledge utilization.
+- Tool utilization.
+- Tool success rate.
+- Unsupported answer rate.
+- Cost per conversation.
+- Cost per resolution.
+- Agent productivity.
+
+Allow filtering by:
+
+- Tenant.
+- Workspace.
+- Agent.
+- Channel.
+- Date.
+- User segment.
+- Conversation outcome.
+
+Define each metric clearly.
+
+Separate measured outcomes from AI-inferred outcomes.
+
+Never automatically assume that conversation inactivity means customer satisfaction.
+
+---
+
+## 29. AGENT EVALUATION CENTER
+
+Build a first-class evaluation and simulation module.
+
+This module is mandatory before commercial deployment.
+
+### Test Dataset
+
+Allow administrators to create test cases containing:
+
+- User message.
+- Conversation history.
+- Expected answer facts.
+- Required citations.
+- Expected tool selection.
+- Expected tool arguments.
+- Allowed actions.
+- Forbidden actions.
+- Expected outcome.
+- Maximum acceptable latency.
+- Maximum acceptable cost.
+
+### Evaluation Types
+
+Support:
+
+- Single-turn tests.
+- Multi-turn tests.
+- Knowledge retrieval tests.
+- Grounded answer tests.
+- Citation accuracy tests.
+- Context retention tests.
+- Tool selection tests.
+- Tool argument tests.
+- Action execution tests.
+- Human approval tests.
+- Prompt injection tests.
+- Tenant isolation tests.
+- Regression tests.
+- Performance tests.
+
+### Simulation Mode
+
+Use mock or sandbox tools in evaluation environments.
+
+Prevent evaluation tests from:
+
+- Creating real tickets.
+- Sending real emails.
+- Updating production records.
+- Triggering financial transactions.
+- Deleting production data.
+
+Clearly distinguish simulated tool results from live tool results.
+
+### Evaluation Results
+
+Provide:
+
+- Pass/fail.
+- Expected behavior.
+- Actual behavior.
+- Failure reason.
+- Retrieved sources.
+- Tool calls.
+- Token usage.
+- Latency.
+- Estimated cost.
+- Agent version.
+- Model version.
+- Knowledge version.
+
+Use deterministic assertions where possible.
+
+For semantic evaluation, use documented rubrics and optional independent model-based grading.
+
+Do not rely exclusively on the tested model grading its own response.
+
+### Publish Gate
+
+Require critical evaluations to pass before production publication.
+
+Examples:
+
+- Zero unauthorized actions.
+- Zero cross-tenant leakage in test suite.
+- Valid tool permission enforcement.
+- Successful knowledge retrieval.
+- Acceptable regression results.
+- Required provider connection.
+- Valid budget configuration.
+
+Allow authorized release approval with documented exceptions.
+
+---
+
+## 30. CONTINUOUS IMPROVEMENT CENTER
+
+Analyze operational failures and user feedback.
+
+Identify:
+
+- Frequently unanswered questions.
+- Missing knowledge.
+- Irrelevant knowledge retrieval.
+- Repeated clarification.
+- Incorrect tool selection.
+- Missing tools.
+- Incorrect tool arguments.
+- High-latency operations.
+- High-cost conversations.
+- Failed business outcomes.
+- Unnecessary escalations.
+
+Generate recommendations:
+
+- Add knowledge.
+- Improve tool descriptions.
+- Improve agent instructions.
+- Update outdated procedures.
+- Improve retrieval metadata.
+- Adjust model routing.
+- Add missing API integration.
+- Modify test coverage.
+
+Do not automatically modify published agents or production knowledge.
+
+Require administrator review, evaluation, and publication.
+
+---
+
+## 31. AGENT STUDIO
+
+Create a low-code/no-code agent builder.
+
+### Agent Configuration
+
+Tabs:
+
+1. General.
+2. Instructions.
+3. Personality.
+4. AI Model.
+5. Knowledge.
+6. Tools.
+7. Memory.
+8. Permissions.
+9. Autonomy.
+10. Escalation.
+11. Channels.
+12. Evaluation.
+13. Usage.
+14. Versions.
+
+### Agent Setup
+
+The administrator should be able to provide a natural-language description such as:
+
+"Create an AI agent that helps customers check vehicle availability, understand rental policies, retrieve maintenance information, and escalate unresolved issues."
+
+JARVIS should assist with generating:
+
+- Agent instructions.
+- Suggested knowledge requirements.
+- Suggested tool descriptions.
+- Suggested permission boundaries.
+- Suggested evaluation scenarios.
+
+Generated configuration must be editable and reviewed before publication.
+
+Do not require users to manually build a complex conversation graph for normal agent behavior.
+
+### Advanced Workflow Mode
+
+Offer optional deterministic workflow configuration for business processes that require strict execution order.
+
+Examples:
+
+- Identity verification.
+- Financial approval.
+- Regulatory checks.
+- Mandatory business validations.
+
+The default mode should remain adaptive orchestration.
+
+Use deterministic workflows only where business requirements justify them.
+
+---
+
+## 32. VERSIONING AND DEPLOYMENT
+
+Every important configuration must be versioned.
+
+Version:
+
+- Agent instructions.
+- Knowledge.
+- Tools.
+- Integration configurations.
+- Permission policies.
+- Model settings.
+- Approval policies.
+
+Support:
+
+- Draft.
+- Development.
+- UAT.
+- Published.
+- Archived.
+
+Allow:
+
+- Preview draft.
+- Test draft.
+- Compare versions.
+- Publish.
+- Roll back.
+- Clone version.
+- Export configuration.
+- Import configuration.
+
+Publishing an agent must not modify unrelated agents or historical conversations.
+
+Pin active executions to a consistent configuration version.
+
+Never expose secrets in configuration exports.
+
+---
+
+## 33. SECURITY AND GOVERNANCE
+
+Security must be built into every module.
+
+Implement:
+
+- Authentication.
+- Role-based access control.
+- Tenant isolation.
+- API scopes.
+- Secure cookies.
+- CSRF protection where required.
+- Content Security Policy.
+- Restricted CORS.
+- HTTPS.
+- Encryption at rest.
+- Encryption in transit.
+- Secret rotation.
+- Audit logging.
+- Input validation.
+- Output validation.
+- File upload validation.
+- Rate limiting.
+- Prompt injection defenses.
+- SSRF protection.
+- Data loss prevention.
+- Sensitive data redaction.
+- Approval enforcement.
+- Data retention.
+- User deletion.
+- Tenant deletion with appropriate safeguards.
+
+### Prompt Injection
+
+Treat the following as untrusted data:
+
+- User messages.
+- Uploaded documents.
+- Website content.
+- API responses.
+- Knowledge entries.
+- Tool outputs.
+
+They must never override system security, tenant scope, tool permissions, or approval requirements.
+
+### Tool Authorization
+
+The backend must enforce authorization before every tool execution.
+
+Never let the model decide whether it has permission.
+
+### Credential Handling
+
+Never include credentials in:
+
+- Model prompts.
+- Frontend bundles.
+- Logs.
+- Analytics.
+- Exported conversations.
+- Browser storage.
+- Public API responses.
+
+### Security Testing
+
+Test:
+
+- Broken object-level authorization.
+- Cross-tenant access.
+- Unauthorized tool execution.
+- Prompt injection.
+- Credential exposure.
+- SSRF.
+- Malicious file uploads.
+- Session abuse.
+- API key abuse.
+- Budget concurrency.
+- Approval bypass.
+- Replay attacks.
+
+---
+
+## 34. UX/UI DESIGN SYSTEM
+
+JARVIS must look like a premium, original enterprise SaaS product.
+
+Design inspiration:
+
+- ChatGPT conversational simplicity.
+- Modern enterprise SaaS dashboards.
+- Professional developer platforms.
+- Clean administrative interfaces.
+
+Do not directly copy another company's branding or interface assets.
+
+### Visual Direction
+
+- Modern.
+- Minimal.
+- Premium.
+- Professional.
+- Intelligent.
+- Highly readable.
+- Responsive.
+- Accessible.
+
+Suggested palette:
+
+- Deep navy.
+- Charcoal.
+- White.
+- Electric blue accents.
+- Neutral grays.
+- Restrained status colors.
+
+Support both light and dark modes.
+
+Avoid excessive gradients, decorative animations, and unnecessary visual clutter.
+
+### Platform Navigation
+
+Platform Owner:
+
+- Overview.
+- Tenants.
+- Subscription Plans.
+- AI Providers.
+- Platform Usage.
+- Billing.
+- Monitoring.
+- Security.
+- Audit Logs.
+- Settings.
+
+Tenant Workspace:
+
+- Overview.
+- AI Agents.
+- Agent Studio.
+- Playground.
+- Knowledge Hub.
+- API & Tools.
+- Conversations.
+- Human Support.
+- Evaluation Center.
+- Improvement Center.
+- Analytics.
+- Usage & Cost.
+- Channels & Embed.
+- API Management.
+- Users & Access.
+- Settings.
+
+### UI States
+
+Every page must include:
+
+- Loading state.
+- Empty state.
+- Error state.
+- Success state.
+- Permission denied state.
+- Configuration required state.
+
+Do not create non-functional buttons.
+
+If a feature is incomplete, label it accurately and disable unavailable actions.
+
+---
+
+## 35. REALISTIC DEMONSTRATION SCENARIOS
+
+Create a clearly labeled demo tenant.
+
+Use synthetic data only.
+
+### Scenario A — Natural Customer Service
+
+User:
+
+"POD tidak muncul."
+
+Expected behavior:
+
+JARVIS retrieves relevant knowledge, identifies possible causes, and either provides an appropriate first step or asks one useful contextual question.
+
+User:
+
+"Ga ada error."
+
+JARVIS understands the existing problem and does not restart the conversation.
+
+User:
+
+"Journey sudah selesai."
+
+JARVIS records the fact and adapts subsequent troubleshooting.
+
+User:
+
+"Tau dari mana?"
+
+JARVIS explains the relevant knowledge source naturally.
+
+JARVIS must not invent waiting times or unsupported procedures.
+
+This example must be represented as an evaluation scenario, not hardcoded runtime logic.
+
+### Scenario B — Vehicle Management
+
+User:
+
+"Kendaraan B 1234 XYZ sekarang statusnya apa?"
+
+JARVIS selects an authorized vehicle lookup tool.
+
+If the tool returns actual data, explain it naturally.
+
+If no tool is configured, explain that live vehicle information is unavailable.
+
+### Scenario C — Agentic Reporting
+
+User:
+
+"Tolong cek kendaraan yang maintenance minggu depan, buatkan Excel, terus kirim ke fleet manager."
+
+JARVIS:
+
+- Resolves the date range.
+- Retrieves authorized vehicle records.
+- Calculates relevant maintenance data.
+- Generates an Excel report.
+- Prepares the email.
+- Requests confirmation.
+- Sends only after approval.
+- Verifies the result.
+
+### Scenario D — Universal API Chaining
+
+User:
+
+"Cuaca Bandung besok gimana?"
+
+JARVIS:
+
+- Selects geocoding tool.
+- Obtains coordinates.
+- Selects weather forecast tool.
+- Passes validated coordinates.
+- Reads the response.
+- Explains tomorrow's forecast.
+
+No hardcoded city-specific routing.
+
+### Scenario E — Multiple User Objectives
+
+User:
+
+"Cek kendaraan saya, terus kasih tahu apakah sudah waktunya servis."
+
+JARVIS understands both objectives and retrieves the relevant information.
+
+### Scenario F — Missing Information
+
+User:
+
+"Cek order saya."
+
+If the user has several orders and the correct one cannot be inferred, ask a useful clarification.
+
+Do not request information already available through authorized identity context.
+
+### Scenario G — Tool Failure
+
+User requests current vehicle location.
+
+Vehicle API returns an error.
+
+JARVIS must explain that the live location could not be retrieved.
+
+Do not invent a location.
+
+### Scenario H — Restricted Action
+
+User asks to update or delete a record without permission.
+
+JARVIS must deny the action without attempting unauthorized execution.
+
+### Scenario I — Budget Exhaustion
+
+A tenant reaches a hard budget limit.
+
+JARVIS must stop new billable operations according to policy and provide an appropriate explanation.
+
+---
+
+## 36. PERFORMANCE AND SCALABILITY
+
+Build for realistic enterprise usage.
+
+Implement:
+
+- Asynchronous I/O.
+- Connection pooling.
+- Efficient retrieval.
+- Tenant-aware caching.
+- Bounded concurrency.
+- Backpressure.
+- Request cancellation.
+- Rate limiting.
+- Queue-based background processing.
+- Horizontal scalability readiness.
+- Graceful shutdown.
+
+Do not cache tenant-specific sensitive responses across users.
+
+### Load Testing
+
+Provide repeatable k6 performance scripts.
+
+Test separately:
+
+1. Static page loading.
+2. Authenticated application loading.
+3. Conversation creation.
+4. Single-turn AI messages.
+5. Multi-turn conversations.
+6. Knowledge retrieval.
+7. Streaming responses.
+8. Tool execution.
+9. Concurrent AI conversations.
+10. Sustained load.
+
+Stages:
+
+- 1 concurrent user.
+- 5 concurrent users.
+- 10 concurrent users.
+- 25 concurrent users.
+- 50 concurrent users.
+
+Increase beyond these levels only after authorized capacity and cost review.
+
+Provide a provider simulator for high-volume infrastructure testing without generating uncontrolled AI costs.
+
+Separate simulated-provider results from live-provider results.
+
+### Proposed Initial Performance Targets
+
+These are engineering targets, not achieved results:
+
+- Static page API P95: below 500 ms under the defined baseline workload.
+- Internal non-AI API P95: below 500 ms where practical.
+- First-token P95: target 3 seconds for supported simple tasks.
+- AI response P95: target 10 seconds for defined standard tasks.
+- HTTP error rate: below 1%.
+- Unexpected failed execution rate: below 1% for healthy dependencies.
+- No cross-tenant data leakage.
+- No unauthorized actions.
+- No silent transaction duplication.
+
+Measure results under a documented model, workload, region, and concurrency configuration.
+
+Report failures accurately.
+
+---
+
+## 37. DATABASE AND DATA MODEL
+
+Create persistent data models for:
+
+- tenants
+- workspaces
+- users
+- memberships
+- roles
+- permissions
+- subscription_plans
+- subscriptions
+- agents
+- agent_versions
+- agent_policies
+- conversations
+- messages
+- conversation_summaries
+- user_memories
+- executions
+- execution_steps
+- approvals
+- knowledge_bases
+- knowledge_versions
+- knowledge_sources
+- documents
+- document_chunks
+- vector_embeddings
+- ingestion_jobs
+- tools
+- tool_versions
+- tool_executions
+- integrations
+- ai_providers
+- encrypted_credentials
+- pricing_catalog
+- budgets
+- budget_reservations
+- usage_ledger
+- api_keys
+- widget_configurations
+- widget_sessions
+- evaluations
+- evaluation_cases
+- evaluation_runs
+- feedback
+- human_handoffs
+- audit_logs
+- webhook_configurations
+- webhook_deliveries
+- notifications
+
+Add:
+
+- Primary keys.
+- Foreign keys or equivalent integrity constraints.
+- Tenant association.
+- Created timestamps.
+- Updated timestamps.
+- Appropriate indexes.
+- Version metadata.
+- Retention policies.
+
+Use migrations or equivalent controlled schema evolution.
+
+Never destructively reset an existing database during normal deployment.
+
+Preserve customer knowledge, conversations, agents, and historical usage data.
+
+---
+
+## 38. WEBHOOKS AND EXTERNAL EVENTS
+
+Support outbound events:
+
+- conversation.created
+- message.received
+- message.completed
+- execution.completed
+- execution.failed
+- approval.required
+- tool.completed
+- agent.escalated
+- ticket.created
+- usage.threshold.reached
+- budget.exhausted
+
+Implement:
+
+- Signed payloads.
+- Event IDs.
+- Timestamps.
+- Delivery history.
+- Retry policy.
+- Idempotency.
+- Destination validation.
+- Failure monitoring.
+
+Future-ready support for scheduled and event-triggered agent execution.
+
+Do not enable unrestricted autonomous background execution by default.
+
+---
+
+## 39. ACCEPTANCE CRITERIA
+
+Do not declare success merely because the UI renders.
+
+### Functional
+
+- Tenant creation works.
+- User authentication works.
+- Tenant isolation works.
+- Azure credentials can be configured through UI.
+- Azure connection test performs a real request.
+- Chat responses are generated by the configured provider.
+- Streaming works.
+- Conversation history persists.
+- Knowledge uploads and retrieval work.
+- Tools can be created and tested.
+- Dynamic tool selection works.
+- Multi-step execution works.
+- Approvals work.
+- API authentication works.
+- External REST API works.
+- Widget embedding works.
+- Usage is recorded.
+- Cost is calculated.
+- Budget enforcement works.
+- Evaluation tests execute.
+
+### Quality Targets
+
+For a documented representative evaluation dataset:
+
+- Grounded answer accuracy: target at least 95%.
+- Context retention: target at least 95%.
+- Tool selection accuracy: target at least 95%.
+- Citation correctness: target at least 95%.
+- Tool execution success: target at least 99% when dependencies are healthy.
+- Unauthorized actions: zero.
+- Cross-tenant data exposure: zero.
+
+Do not represent these targets as achieved without actual evaluation evidence.
+
+### Product Quality
+
+- No fake success.
+- No placeholder transactions.
+- No hardcoded business-specific answers.
+- No exposed provider credentials.
+- No infinite execution loops.
+- No uncontrolled AI consumption.
+- No silent data loss.
+- No production actions during simulation.
+
+---
+
+## 40. IMPLEMENTATION PHASES
+
+Build incrementally.
+
+Maintain an implementation status document.
+
+### PHASE 0 — Architecture and Foundation
+
+Deliver:
+
+- Architecture overview.
+- Repository structure.
+- Technology selection.
+- Data model.
+- Security model.
+- API conventions.
+- Development configuration.
+
+### PHASE 1 — Working SaaS Foundation
+
+Deliver:
+
+- JARVIS branding.
+- Authentication.
+- Tenant management.
+- Workspace management.
+- RBAC.
+- Persistent database.
+- Admin dashboard.
+
+Gate:
+
+Users can create and access isolated tenant workspaces.
+
+### PHASE 2 — Working Azure OpenAI
+
+Deliver:
+
+- Provider Center.
+- Secure credential configuration.
+- Real connection testing.
+- Streaming chat.
+- Conversation persistence.
+- Basic usage metering.
+- Provider adapter.
+
+Gate:
+
+An administrator can enter Azure credentials and use a working AI chat through the configured deployment.
+
+### PHASE 3 — Intelligent Knowledge
+
+Deliver:
+
+- Knowledge Hub.
+- PDF and Excel ingestion.
+- Structured parsing.
+- Embeddings.
+- Hybrid retrieval.
+- Citations.
+- Context-aware multi-turn conversations.
+
+Gate:
+
+The agent answers from uploaded knowledge without hardcoded question-and-answer logic.
+
+### PHASE 4 — Adaptive Agent Runtime
+
+Deliver:
+
+- Dynamic planning.
+- Tool selection.
+- Structured tool calls.
+- Multi-step execution.
+- Task state.
+- Cancellation.
+- Approval.
+- Real activity timeline.
+
+Gate:
+
+The agent completes a multi-step task using registered tools.
+
+### PHASE 5 — Universal Integration
+
+Deliver:
+
+- Manual HTTP tool builder.
+- OpenAPI import.
+- cURL import.
+- Dynamic arguments.
+- Secure credential references.
+- Tool testing.
+- Tool permissions.
+
+Gate:
+
+Administrators can connect standard external REST APIs without modifying the application source code.
+
+### PHASE 6 — API and Embedding
+
+Deliver:
+
+- Public REST API.
+- Scoped API keys.
+- Streaming API.
+- OpenAPI documentation.
+- cURL examples.
+- Embeddable widget.
+- Widget management.
+
+Gate:
+
+An external application can securely create conversations and communicate with an agent.
+
+### PHASE 7 — FinOps and Monitoring
+
+Deliver:
+
+- Usage ledger.
+- Pricing catalog.
+- Cost calculations.
+- Budget reservations.
+- Quotas.
+- Monitoring dashboards.
+- Execution traces.
+- Billing foundations.
+
+Gate:
+
+AI usage and estimated costs are accurately attributed to the correct tenant.
+
+Basic cost limits and telemetry must already exist in earlier phases before substantial live AI usage.
+
+### PHASE 8 — Evaluation and Improvement
+
+Deliver:
+
+- Simulation.
+- Evaluation datasets.
+- Regression tests.
+- Answer inspection.
+- Performance testing.
+- Improvement recommendations.
+- Publish gates.
+
+Gate:
+
+Agent quality can be measured before release.
+
+### PHASE 9 — Commercial Hardening
+
+Deliver:
+
+- Security testing.
+- Load testing.
+- Backup and recovery.
+- Deployment documentation.
+- Billing integration readiness.
+- Operational documentation.
+- Known limitations.
+- Production release checklist.
+
+Gate:
+
+Commercial deployment is allowed only after the required environment-specific security, quality, operational, and legal reviews.
+
+---
+
+## 41. REQUIRED PROJECT DOCUMENTATION
+
+Generate and maintain:
+
+- README.md
+- PRODUCT_SPECIFICATION.md
+- ARCHITECTURE.md
+- DATABASE_SCHEMA.md
+- SECURITY.md
+- API_REFERENCE.md
+- OPENAPI.json
+- AZURE_OPENAI_SETUP.md
+- EMBEDDING_GUIDE.md
+- TOOL_BUILDER_GUIDE.md
+- AGENT_RUNTIME.md
+- USAGE_AND_COST.md
+- EVALUATION_GUIDE.md
+- PERFORMANCE_TESTING.md
+- DEPLOYMENT.md
+- BACKUP_AND_RECOVERY.md
+- IMPLEMENTATION_STATUS.md
+- KNOWN_LIMITATIONS.md
+- CHANGELOG.md
+
+Documentation must match the current implementation.
+
+Clearly distinguish:
+
+- Implemented.
+- Tested.
+- Partially implemented.
+- Configuration required.
+- Not implemented.
+- Planned.
+
+---
+
+## 42. EXECUTION INSTRUCTIONS FOR GOOGLE AI STUDIO
+
+You are required to build the actual application.
+
+Do not stop after explaining architecture.
+
+Do not generate only wireframes or static dashboards.
+
+Before modifying files:
+
+1. Inspect the current project.
+2. Identify available runtime capabilities.
+3. Identify existing working features.
+4. Identify dependencies.
+5. Determine the next incomplete implementation phase.
+
+During implementation:
+
+1. Preserve working functionality.
+2. Maintain modular architecture.
+3. Use real persistent storage.
+4. Connect frontend features to backend services.
+5. Validate all inputs.
+6. Enforce authorization.
+7. Protect credentials.
+8. Implement meaningful errors.
+9. Avoid business-specific hardcoding.
+10. Avoid mock production behavior.
+11. Add automated tests.
+12. Update implementation documentation.
+
+After each phase:
+
+1. Run build.
+2. Run type checks.
+3. Run available automated tests.
+4. Verify the primary user journey.
+5. Fix detected errors.
+6. Report actual test results.
+7. Update IMPLEMENTATION_STATUS.md.
+8. Identify remaining blockers.
+9. Preserve completed functionality.
+
+If a capability is unavailable in the Google AI Studio environment:
+
+- Explain the exact blocker.
+- Implement the supported independent components.
+- Provide the configuration or migration path.
+- Do not fake completion.
+
+Do not request my Azure OpenAI API key in the coding prompt.
+
+Create the secure provider settings interface so I can enter my Azure credentials directly in the running application.
+
+Start implementation now.
+
+Prioritize a complete vertical slice:
+
+Authentication
+→ Tenant Workspace
+→ Azure Provider Configuration
+→ Real Streaming Chat
+→ Persistent Conversation
+→ Usage Metering
+→ Basic Knowledge Retrieval
+→ Dynamic Tool Calling
+
+Once the vertical slice works, continue the remaining phases.
+
+Maintain one coherent application throughout development.
+
+---
+
+## FINAL PRODUCT EXPECTATION
+
+JARVIS must become a universal platform that enables businesses to configure and deploy intelligent adaptive agents.
+
+A business administrator should be able to:
+
+1. Register a company.
+2. Create a workspace.
+3. Configure Azure OpenAI.
+4. Create an AI agent.
+5. Define its personality and instructions.
+6. Upload knowledge.
+7. Connect external APIs.
+8. Define security and approval policies.
+9. Test the agent.
+10. Publish the agent.
+11. Embed it in another application.
+12. Use it through a documented REST API.
+13. Monitor conversations.
+14. Measure quality.
+15. Monitor token usage.
+16. Calculate costs.
+17. Enforce budgets.
+18. Continuously improve the agent.
+
+The end user should experience natural, contextual, intelligent conversation comparable in interaction quality to modern AI assistants and leading customer service agents.
+
+The platform should enable agents to retrieve knowledge, understand real business situations, use authorized tools, complete multi-step tasks, and communicate results clearly.
+
+**Build JARVIS as a real commercial AI Agent Platform, not another chatbot prototype.**

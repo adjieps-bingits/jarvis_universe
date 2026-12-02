@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom clean scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+/* Markdown prose inside chat */
+.jarvis-prose p {
+  margin-bottom: 0.65rem;
+  line-height: 1.6;
+}
+.jarvis-prose p:last-child {
+  margin-bottom: 0;
+}
+.jarvis-prose ul, .jarvis-prose ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+}
+.jarvis-prose ul {
+  list-style-type: disc;
+}
+.jarvis-prose ol {
+  list-style-type: decimal;
+}
+.jarvis-prose li {
+  margin-bottom: 0.25rem;
+}
+.jarvis-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.85rem;
+}
+.jarvis-prose th, .jarvis-prose td {
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+}
+.jarvis-prose th {
+  font-weight: 600;
+  background: rgba(148, 163, 184, 0.08);
+}
+.jarvis-prose pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 0.65rem 0;
+  font-size: 0.8125rem;
+}
+.jarvis-prose code:not(pre code) {
+  background: rgba(148, 163, 184, 0.16);
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
